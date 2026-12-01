@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+<title id="title">AWEN DIGITALS symbol</title>
+<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#5928e5"/><stop offset=".52" stop-color="#345dff"/><stop offset="1" stop-color="#00a8ff"/></linearGradient></defs>
+<path d="M16 96 52 24 Q56 16 64 16 H72 Q80 16 84 24 L108 66 H83 L67 39 33 96 Z" fill="url(#g)"/>
+<path d="M17 97 58 70 Q79 56 101 68 L112 75 Q91 66 73 78 L29 104 Q20 109 13 105 Z" fill="url(#g)"/>
+</svg>
