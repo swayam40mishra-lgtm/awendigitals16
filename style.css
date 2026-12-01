@@ -842,3 +842,322 @@ p { color: #858585; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+/* =========================================
+   AWEN DIGITALS — CINEMATIC PORTFOLIO
+========================================= */
+
+.portfolio-section {
+  --portfolio-bg: #090909;
+  --portfolio-card: #141414;
+  --portfolio-orange: #ff7417;
+  --portfolio-muted: #a3a3a3;
+
+  background: var(--portfolio-bg);
+  color: #fff;
+  overflow: hidden;
+}
+
+.portfolio-section .container {
+  position: relative;
+}
+
+.portfolio-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 48px;
+}
+
+.portfolio-heading .eyebrow {
+  color: var(--portfolio-orange);
+}
+
+.portfolio-heading .eyebrow::before {
+  background: var(--portfolio-orange);
+}
+
+.portfolio-heading h2 {
+  max-width: 750px;
+  margin-bottom: 16px;
+  color: #fff;
+  font-size: clamp(2.6rem, 6vw, 5rem);
+}
+
+.portfolio-heading p {
+  max-width: 560px;
+  margin: 0;
+  color: #aaa;
+  font-size: 1rem;
+}
+
+.portfolio-accent {
+  color: var(--portfolio-orange);
+}
+
+.portfolio-count {
+  flex-shrink: 0;
+  padding: 10px 15px;
+  border: 1px solid rgba(255,255,255,.17);
+  border-radius: 100px;
+  color: #ddd;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.portfolio-card {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.11);
+  border-radius: 20px;
+  background: var(--portfolio-card);
+  color: #fff;
+  transition:
+    transform .35s ease,
+    border-color .35s ease,
+    box-shadow .35s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(255,116,23,.65);
+  box-shadow: 0 25px 65px rgba(0,0,0,.38);
+}
+
+.portfolio-visual {
+  position: relative;
+  min-height: 260px;
+  overflow: hidden;
+  padding: 28px;
+  background:
+    radial-gradient(
+      circle at 80% 15%,
+      rgba(255,116,23,.16),
+      transparent 38%
+    ),
+    linear-gradient(145deg, #202020, #101010);
+}
+
+.portfolio-browser {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  border: 1px solid rgba(255,255,255,.17);
+  border-radius: 12px;
+  background: #202020;
+  box-shadow: 0 22px 55px rgba(0,0,0,.4);
+  transition: transform .45s ease;
+}
+
+.portfolio-card:hover .portfolio-browser {
+  transform: scale(1.035);
+}
+
+.portfolio-browser-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 11px;
+  background: #202020;
+}
+
+.portfolio-browser-bar > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #777;
+}
+
+.portfolio-browser-bar small {
+  flex: 1;
+  overflow: hidden;
+  margin-left: 9px;
+  color: #aaa;
+  font-size: .62rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.portfolio-browser-bar b {
+  color: var(--portfolio-orange);
+  font-size: .9rem;
+}
+
+.portfolio-browser img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+  background: #252525;
+}
+
+.portfolio-number {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 50%;
+  background: rgba(0,0,0,.65);
+  color: #fff;
+  font-size: .75rem;
+  font-weight: 800;
+  backdrop-filter: blur(10px);
+}
+
+.portfolio-open {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  padding: 10px 13px;
+  border-radius: 6px;
+  background: var(--portfolio-orange);
+  color: #111;
+  font-size: .65rem;
+  font-weight: 900;
+  letter-spacing: .04em;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: .3s ease;
+}
+
+.portfolio-card:hover .portfolio-open,
+.portfolio-card:focus-visible .portfolio-open {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.portfolio-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 23px 25px;
+}
+
+.portfolio-category {
+  color: var(--portfolio-orange);
+  font-size: .66rem;
+  font-weight: 900;
+  letter-spacing: .13em;
+}
+
+.portfolio-info h3 {
+  margin: 9px 0 0;
+  color: #fff;
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+}
+
+.portfolio-arrow {
+  display: grid;
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50%;
+  color: var(--portfolio-orange);
+  font-size: 1.25rem;
+  transition: .3s ease;
+}
+
+.portfolio-card:hover .portfolio-arrow {
+  border-color: var(--portfolio-orange);
+  background: var(--portfolio-orange);
+  color: #111;
+  transform: rotate(45deg);
+}
+
+.portfolio-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 35px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,.14);
+  color: #999;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+/* Tablet */
+@media (max-width: 800px) {
+  .portfolio-grid {
+    gap: 17px;
+  }
+
+  .portfolio-visual {
+    min-height: 210px;
+    padding: 20px;
+  }
+
+  .portfolio-info {
+    padding: 19px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .portfolio-heading {
+    display: block;
+    margin-bottom: 32px;
+  }
+
+  .portfolio-heading h2 {
+    font-size: clamp(2.5rem, 11vw, 3.6rem);
+  }
+
+  .portfolio-count {
+    display: inline-flex;
+    margin-top: 20px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .portfolio-visual {
+    min-height: 220px;
+    padding: 22px;
+  }
+
+  .portfolio-browser img {
+    aspect-ratio: 16 / 10;
+  }
+
+  .portfolio-open {
+    right: 32px;
+    bottom: 34px;
+    opacity: 1;
+    transform: none;
+  }
+
+  .portfolio-bottom {
+    flex-direction: column;
+    font-size: .62rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-card,
+  .portfolio-browser,
+  .portfolio-arrow,
+  .portfolio-open {
+    transition: none;
+  }
+}
